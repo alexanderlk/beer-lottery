@@ -12,7 +12,7 @@ import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.springframework.test.web.reactive.server.WebTestClient;
 import reactor.core.publisher.Flux;
 
-import java.time.Instant;
+import java.time.OffsetDateTime;
 import java.util.List;
 
 import static org.mockito.ArgumentMatchers.anyList;
@@ -36,8 +36,8 @@ class TicketControllerSliceTest {
     @Test
     @DisplayName("GET /api/tickets streams all tickets as JSON")
     void listTickets_returnsAllTickets() {
-        var t1 = new Ticket(5,  "Alice", Instant.now());
-        var t2 = new Ticket(12, "Bob",   Instant.now());
+        var t1 = new Ticket(5,  "Alice", OffsetDateTime.now());
+        var t2 = new Ticket(12, "Bob",   OffsetDateTime.now());
         when(ticketService.getAllTickets()).thenReturn(Flux.just(t1, t2));
 
         client.get().uri("/api/tickets")
@@ -66,7 +66,7 @@ class TicketControllerSliceTest {
     @Test
     @DisplayName("POST /api/tickets/buy returns 201 with purchased tickets")
     void buyTickets_returns201() {
-        var bought = new Ticket(7, "Charlie", Instant.now());
+        var bought = new Ticket(7, "Charlie", OffsetDateTime.now());
         when(ticketService.buyTickets(anyList())).thenReturn(Flux.just(bought));
 
         var request = List.of(new BuyTicketRequest("Charlie", 7));

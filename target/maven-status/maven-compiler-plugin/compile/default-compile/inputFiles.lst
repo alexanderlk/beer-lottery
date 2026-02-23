@@ -1,6 +1,0 @@
-/home/alexanderlk/dev/source/beer-lottery/src/main/java/com/beerlottery/BeerLotteryApplication.java
-/home/alexanderlk/dev/source/beer-lottery/src/main/java/com/beerlottery/controller/TicketController.java
-/home/alexanderlk/dev/source/beer-lottery/src/main/java/com/beerlottery/model/BuyTicketRequest.java
-/home/alexanderlk/dev/source/beer-lottery/src/main/java/com/beerlottery/model/Ticket.java
-/home/alexanderlk/dev/source/beer-lottery/src/main/java/com/beerlottery/repository/TicketRepository.java
-/home/alexanderlk/dev/source/beer-lottery/src/main/java/com/beerlottery/service/TicketService.java

@@ -1,6 +1,0 @@
-com/beerlottery/controller/TicketController.class
-com/beerlottery/repository/TicketRepository.class
-com/beerlottery/model/BuyTicketRequest.class
-com/beerlottery/service/TicketService.class
-com/beerlottery/model/Ticket.class
-com/beerlottery/BeerLotteryApplication.class

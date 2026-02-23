@@ -1,9 +1,13 @@
 package com.beerlottery.model;
 
-import java.time.Instant;
+import org.springframework.data.annotation.Id;
+import org.springframework.data.relational.core.mapping.Table;
 
+import java.time.OffsetDateTime;
+
+@Table("ticket")
 public record Ticket(
-        int number,
+        @Id Integer number,
         String owner,
-        Instant boughtAt
+        OffsetDateTime boughtAt
 ) {}
