@@ -1,0 +1,3 @@
+com/beerlottery/controller/TicketControllerSliceTest.class
+com/beerlottery/service/TicketServiceTest.class
+com/beerlottery/controller/TicketControllerIntegrationTest.class
